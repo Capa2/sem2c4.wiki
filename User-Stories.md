@@ -6,15 +6,13 @@
 * Kunne bestille et brugerdefineret produkt, så jeg kan designe et skræddersyet løsning
 * Kunne se en visualisering af min valgte løsning.
 * Brugerdefineret: bredde, længde, tag, tilføjelse af skur: beklædning, størrelse og gulv, placering (hvilket hjørne)
+* Anmode om henvisning til håndværkere, så jeg ikke selv skal bygge min løsning 
 
 ## Som sælger vil jeg..
 * Kunne se alle forespørgsler, så jeg proaktivt kan vejlede vores kunder
 * Kunne godkende brugerdefinerede forespørgsler, så jeg kan sikre at vores løsninger er levedygtige
 * Kunne se forespørgslernes indkøbspris og anbefalet salgspris, så jeg kan prissætte kundens ønske
 
-# Noter fra video
+## Noter fra video
 Service: vejledning, produkt tegning, byggevejledning, og byggematrialer.
-
-Fortrækker at have en sælger/kontaktperson inden over, som proaktivt vejleder om kundens løsning
-Henviser til tømre m.m. men er ikke involveret i konstruktionen
 Krav til materiale, stolper m.m. baseret på vægt/størrelse
