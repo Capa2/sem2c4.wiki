@@ -1,6 +1,23 @@
-## Som kunde vil jeg kunne..
-* [L] se en liste over løsningsforslag, så jeg kan blive inspireret, til at udarbejde min løsning.
+## ..
+* [L] Som kunde kan jeg se en liste over løsningsforslag, så jeg kan konkretisere mine muligheder
 - givet jeg finder en løsning så kan jeg sende en forespørgsel til en sælger når jeg har valgt mit produkt
+
+Scenario: Browsing
+
+Given: Brugeren har navigeret til løsningsforslagssiden
+
+When: The user selected forgot password option
+
+And: Entered a valid email to receive a link for password recovery
+
+Then: The system sent the link to the entered email
+
+Given: The user received the link via the email
+
+When: The user navigated through the link received in the email
+
+Then: The system enables the user to set a new password
+
 
 * [M] sortere og filtrerer løsningsforslag, så jeg kan få overblik over de tilbud der er relevante for mig
 - givet at en eller flere løsningsforslag matcher, når jeg har krav til min løsning, så kan jeg isolere de relevante løsninger.
