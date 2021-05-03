@@ -12,6 +12,7 @@
 * Kunne se alle forespørgsler, så jeg proaktivt kan vejlede vores kunder
 * Kunne godkende brugerdefinerede forespørgsler, så jeg kan sikre at vores løsninger er levedygtige
 * Kunne se forespørgslernes indkøbspris og anbefalet salgspris, så jeg kan prissætte kundens ønske
+* Som sælger vil jeg kun have holdbare og færdige løsninger så jeg ikke skal redigere i løsningerne. 
 
 ## Noter fra video
 Service: vejledning, produkt tegning, byggevejledning, og byggematrialer.
