@@ -31,7 +31,7 @@
 - givet kundens valg er prissat i databasen, når jeg processere en forespørgelse, så kan jeg prissætte uden en detaljeret gennemgang af løsningen.
 
 * [L] Som sælger ønsker jeg kun at have holdbare og færdige løsninger sådan at jeg kan give et tilbud på en holdbar løsning.
--givet at listen over mål og valg er komplet og uden mangler, når kunden eller jeg skal vælge materiale etc. så jeg eller kunden kun kan vælge en komplet løsning.
+- givet at listen over mål og valg er komplet og uden mangler, når kunden eller jeg skal vælge materiale etc. så jeg eller kunden kun kan vælge en komplet løsning.
 
 ## Noter fra video
 Service: vejledning, produkt tegning, byggevejledning, og byggematrialer.
