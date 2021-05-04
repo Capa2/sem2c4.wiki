@@ -1,32 +1,15 @@
 ## ..
-* [L] Som kunde kan jeg se en liste over løsningsforslag, så jeg kan konkretisere mine muligheder
-- givet jeg finder en løsning så kan jeg sende en forespørgsel til en sælger når jeg har valgt mit produkt
+* [L] Som kunde kan jeg se en detaljeret liste over løsningsforslag, så jeg kan vælge et konkret udgangspunkt for min løsning
+- givet jeg finder en potentiel løsning på siden med løsningsforslag, når jeg klikker på min valgte løsning, lander jeg på en side med nødvendigt information og mulighed for at lave en forespørgelse
 
-Scenario: Browsing
-
-Given: Brugeren har navigeret til løsningsforslagssiden
-
-When: The user selected forgot password option
-
-And: Entered a valid email to receive a link for password recovery
-
-Then: The system sent the link to the entered email
-
-Given: The user received the link via the email
-
-When: The user navigated through the link received in the email
-
-Then: The system enables the user to set a new password
-
-
-* [M] sortere og filtrerer løsningsforslag, så jeg kan få overblik over de tilbud der er relevante for mig
-- givet at en eller flere løsningsforslag matcher, når jeg har krav til min løsning, så kan jeg isolere de relevante løsninger.
+* [M] Som kunde kan jeg sortere og filtrerer listen over løsningsforslag, så jeg kan få overblik over de tilbud der er relevante for mig
+- givet at jeg har et eller flere konkrete krav til min løsning, når jeg definerer kravene på siden, så forsvinder løsningsforslag som ikke lever op til mine krav.
 
 * [L] se detaljeret information om de forskellige løsningsforslag i form af en beskrivelse, leveringsomkostninger og pdf tegning.
-- givet at jeg har fundet et løsningsforslag, når jeg er browser løsningsforslagslisterne, så jeg få løsningen uddybet og visualiseret.
+- givet at jeg har navigeret til en side med et løsningsforslag, når jeg er browser løsningsforslagslisterne, så jeg få løsningen uddybet og visualiseret.
 
 * [M] bestille en løsning baseret på et løsningsforslag.
-- givet at jeg har de relevante mål, så jeg kan sende en passende forespørsel, når jeg er afklaret med mine valg.
+- givet at jeg har de relevante mål, så jeg kan sende en passende forespørgsel, når jeg er afklaret med mine valg.
 
 * [L] bestille et brugerdefineret produkt, så jeg kan designe en skræddersyet løsning
 - givet at jeg kender mål og materiale, når jeg ønsker at sammensætte løsning fra bunden, så kan jeg sende en passende forespørgsel 
