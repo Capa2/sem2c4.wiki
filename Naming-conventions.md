@@ -22,6 +22,6 @@ Example: The person class has the variable <int age> and the method <getAge()>.
 This method is applicable when two or more variable share data type and context, or the data source lies within a child object.
 Example: The Person class has the variables <String firstname> and <String lastname> and the methods <getFirstname()> and <getLastname()>. The DatabaseMapper class has a child object of the Database class, which has the <int IP> variable. The DatabaseMapper has a <getDatabaseIp()> method. 
 
-1. **[action][object][interaction][object][variable]**
+1. **[action][object][relationship][object][variable]**
 This method is applicable when the primary object creates an interaction between two secondary objects.
 Example: The UserSystem class has the <addUsertoUserList()> method, to add User objects to an UserList objects' internal list.
