@@ -1,8 +1,7 @@
-# To do
-## Mandag:
-* Færdiggør udkast til user stories 
-* Tilføj acceptkriterier
-* Estimer hver user story's opgavekompleksitet (S/M/L). 
+# To do // Tirsdag
+* use case diagram
+* aktivitetsdiagram
+* domænemodel
 
 ## Andet:
 * Skrive wiki dokumenter
