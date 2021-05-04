@@ -8,8 +8,9 @@
 * Opsætte projekt baseret på startcode
 * Uddelegere ansvarsområder og/eller opgaver
 
-## ressourcer
-[Moodletråd: Semesterprojekt](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149)
+## Ressourcer
+* [Moodletråd: Semesterprojekt](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149)
+* [Fog Carporte](https://www.johannesfog.dk/carporte)
 
 # Status på implementering
 Ingen implementering endnu.
