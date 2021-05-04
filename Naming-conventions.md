@@ -9,4 +9,4 @@ Variables should reflect only the data it contains, without additional informati
 ### Methods
 Methods should be camel case: i.e. exampleMethod.
 
-Methods should be named as <action><identifier><object>. Identifiers should only be added if the class contain 2 or more methods of the same data and with similar context. For example, the class person could have getFirstName and getLastName. If there was only one method for retrieving names, it should be getName and not getFullName, because the identifier is redundant.
+Methods should be named as [action][identifier][object]. Identifiers should only be added if the class contain 2 or more methods of the same data and with similar context. For example, the class person could have getFirstName and getLastName. If there was only one method for retrieving names, it should be getName and not getFullName, because the identifier is redundant.
