@@ -14,8 +14,9 @@
 ## Sælger
 * **[L] Som sælger kan jeg se en detaljeret liste over forespørgsler, så jeg kan vælge en forespørgsel at behandle.**
 > givet jeg navigerer til siden med forespørgselsoversigten, når en eller flere kunder har sendt en forespørgsel, så jeg kan kontakte dem med henblik på vejledning og salg.
-
 * **[M] Som sælger kan jeg åbne kundens forespørgsel, så jeg proaktivt kan vejlede og fremme salg**
 > givet at listen over mål og valg er komplet og uden mangler, når kunden eller jeg skal vælge materiale etc. så jeg eller kunden kun kan vælge en ufejlbar og komplet løsning.
-* **[L] Som sælger kan jeg se forespørgslernes indkøbspris og anbefalet salgspris, så jeg kan prissætte kundens ønske.**
-> givet kundens valg er prissat i databasen, når jeg behandler en forespørgelse, så kan jeg prissætte uden en detaljeret gennemgang af løsningen.
+* **[L] Som sælger kan jeg se forespørgslernes indkøbspris, så systemet kan beregne en salgspris.
+> givet kundens valg er prissat i databasen, når jeg åbner en forespørgelse, så viser systemet indkøbsprisen baseret på de valgte materialer.
+* **[S] Som sælger kan jeg generere en anbefalet salgspris, så jeg kan prissætte med udgangspunkt i en standardiseret avance.
+> givet indkøbsprisen er beregnet, når jeg åbner en forespørgsel, så jeg kan prissætte kundens ønske.
