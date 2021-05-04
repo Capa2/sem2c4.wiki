@@ -1,5 +1,5 @@
 ## Kunder
-* **[L] Som kunde kan jeg se en detaljeret liste over løsningsforslag, så jeg kan vælge en konkret løsning.**
+* **[L] Som kunde kan jeg se en detaljeret liste over løsningsforslag, så jeg kan blive videresendt til en konkret løsning.**
 > givet jeg finder en potentiel løsning på siden med løsningsforslag, når jeg klikker på min valgte løsning, lander jeg på en side med nødvendigt information og mulighed for at lave en forespørgelse
 * **[S] Som kunde kan jeg sortere og filtrerer listen over løsningsforslag, så jeg kan få overblik over de tilbud der er relevante for mig.**
 > givet at jeg har et eller flere konkrete krav til min løsning, når jeg definerer kravene på siden, så forsvinder løsningsforslag som ikke lever op til mine krav.
