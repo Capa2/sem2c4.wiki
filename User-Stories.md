@@ -18,3 +18,6 @@
 > givet kundens valg er prissat i databasen, når jeg åbner en forespørgelse, så viser systemet indkøbsprisen baseret på de valgte materialer.
 * **[S] Som sælger kan jeg generere en anbefalet salgspris, så jeg kan prissætte med udgangspunkt i en standardiseret avance.**
 > givet indkøbsprisen er beregnet, når jeg åbner en forespørgsel, så jeg kan prissætte kundens ønske.
+## Kunde/Sælger
+* **[L] Som kunde eller sælger kan jeg åbne korrespondancer (forespørgelse + respons), så jeg kan se status videreføre ordren
+> givet en kunde har sendt en forespørgsel, når brugeren åbner korrespondancen, så kan brugeren se korresponshistorik, og sende nye beskeder
