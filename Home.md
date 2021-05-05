@@ -1,7 +1,6 @@
-# To do // Tirsdag
-* use case diagram
-* aktivitetsdiagram
+# To do // Onsdag
 * domænemodel
+* ERR Diagram
 
 ## Andet:
 * Skrive wiki dokumenter
