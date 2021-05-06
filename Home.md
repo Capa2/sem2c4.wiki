@@ -3,6 +3,7 @@
 * ERR Diagram
 
 ## Andet:
+* Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) til process og rapport og udvikel en dokumentationsstrategi hurtigst muligt
 * Læs kort om [Facade pattern](https://en.wikipedia.org/wiki/Facade_pattern)
 * Skrive wiki dokumenter
 * Opsætte projekt baseret på startcode
