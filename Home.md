@@ -1,6 +1,7 @@
 # To do // Torsdag
 ### Johan:
 * check domænemodel
+* ER Diagram (review)
 * navigationsdiagram
 
 ### Alex:
