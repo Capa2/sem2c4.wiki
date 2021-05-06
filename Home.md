@@ -1,18 +1,18 @@
 # To do // Torsdag
-## Johan:
+### Johan:
 * check domænemodel
 * ERR Diagram - opdater efter video review
 * navigationsdiagram
 
-## Alex:
+### Alex:
 * aktivitetsdiagram
 * startkode
 * Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) og skriv opsumering som oplæg til dokumentationsstrategi 
 
-Todo // Fredag
+# Todo // Fredag
 START KODE
 
-## Andet:
+# Andre opgaver:
 * Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) til process og rapport og bliv enige om en dokumentationsstrategi hurtigst muligt
 * Læs kort om [Facade pattern](https://en.wikipedia.org/wiki/Facade_pattern)
 * Skrive wiki dokumenter
