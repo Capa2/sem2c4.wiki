@@ -19,3 +19,6 @@
 * Websitet skal deployes i skyen (Digital Ocean)
 
 * Kildekoden skal være tilgængelig i et GitHub repository.
+
+Hvis de er et problem
+
