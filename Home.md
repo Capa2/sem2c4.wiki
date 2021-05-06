@@ -3,6 +3,7 @@
 * ERR Diagram
 
 ## Andet:
+* Læs kort om [Facade pattern](https://en.wikipedia.org/wiki/Facade_pattern)
 * Skrive wiki dokumenter
 * Opsætte projekt baseret på startcode
 * Uddelegere ansvarsområder og/eller opgaver
