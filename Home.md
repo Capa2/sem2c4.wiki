@@ -6,7 +6,7 @@
 
 ### Alex:
 * aktivitetsdiagram
-* startkode
+* startkode v
 * Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) og skriv opsumering som oplæg til dokumentationsstrategi 
 
 # Todo // Fredag
