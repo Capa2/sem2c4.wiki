@@ -1,5 +1,5 @@
 # Punkter fra review
-* **leveringsomkostninger** beregnes ud fra afstand (postnr) og vægt/størrelse (matrialer) - Dette er et gæt da det ikke er specificeret i videoen.
+* **leveringsomkostninger** beregnes ud fra afstand (postnr) og vægt/størrelse (matrialer) - dette er et gæt da det ikke er specificeret i videoen.
 * **Beklædningstyper** kan vælges i forskellige typer og farver (eller umalet)
 * **Personlig kontakt** mellem sælger og kunden på telefon eller mail, med henblik på et tilbud og vejledning m.m. efter forespørgsel er sendt  
 * **Mondteringsvejledning** sendes med predefineret carporte - er egen database nødvendig?
