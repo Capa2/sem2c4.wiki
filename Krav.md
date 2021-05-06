@@ -4,7 +4,7 @@
 
 ###Projektets krav:
 
- *At vi skal udvikle og teste et system der skal overholde specifikke kundekrav og kriterier som er udformet på baggrund af gruppens userstories.
+* At vi skal udvikle og teste et system der skal overholde specifikke kundekrav og kriterier som er udformet på baggrund af gruppens userstories.
 
 * Vi har udviklet user storiesene som løbende kan opdateres på bagrund af opgavens omfang, product owners krav og eventulle nye krav.
 
