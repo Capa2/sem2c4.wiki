@@ -4,4 +4,9 @@ Video: [Sælgers præsentation af casen](https://cphbusiness.mrooms.net/mod/book
 
 Projektets krav:
 
-udvikling og test af system der overholder specifikke kundekrav.
+At vi skal udvikle og teste et system der skal overholde specifikke kundekrav og kriterier som er udformet på baggrund af specifikke userstories.
+
+
+
+
+
