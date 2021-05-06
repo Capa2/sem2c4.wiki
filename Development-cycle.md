@@ -23,3 +23,4 @@
 18. Check for merge conflicts & compatibility issues
 19. Push to MAIN BRANCH
 20. PARTY
+21. Understand Hell yearh
