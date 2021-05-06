@@ -1,6 +1,11 @@
-# To do // Onsdag
-* domænemodel
-* ERR Diagram
+# To do // Torsdag
+* domænemodel (johan)
+* ERR Diagram - opdater efter video review (johan)
+* aktivitetsdiagram (alex)
+* startkode (alex)
+
+Todo // Fredag
+START KODE
 
 ## Andet:
 * Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) til process og rapport og bliv enige om en dokumentationsstrategi hurtigst muligt
