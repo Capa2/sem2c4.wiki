@@ -13,6 +13,7 @@ START KODE
 * Skrive wiki dokumenter
 * Opsætte projekt baseret på startcode
 * Uddelegere ansvarsområder og/eller opgaver
+* Klargør test-indhold til database
 
 ## Ressourcer
 * [Moodletråd: Semesterprojekt](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149)
