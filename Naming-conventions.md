@@ -12,7 +12,7 @@ Methods should be camel case, i.e: **exampleMethod**.
 Methods have 4 levels of complexity:
 1. **[action]**
 This method type is applicable when the context of the method, and primary function of the class, can be derived from the class name.
-_**Example:** the UserList class has the methods add() and delete(). The Runnable interface has the method <run()>._
+_**Example:** the UserList class has the methods add() and delete(). The Runnable interface has the method run()._
 
 1. **[action][variable]**
 This method is applicable when interacting with a singular variable, and no other similar interactions exists.
