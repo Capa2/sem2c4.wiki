@@ -1,7 +1,6 @@
 # To do // Torsdag
 ### Johan:
 * check domænemodel
-* ERR Diagram - opdater efter video review
 * navigationsdiagram
 
 ### Alex:
