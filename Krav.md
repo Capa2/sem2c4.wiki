@@ -9,6 +9,7 @@ At vi skal udvikle og teste et system der skal overholde specifikke kundekrav og
 Vi har udviklet user storiesene som løbende kan opdateres på bagrund af opgavens omfang, product owners krav og eventulle nye krav.
 
 En MySQL database 8.0 database
+
 Flerlagsarkitekteur imellem som bliver med kodestrukturen, jsp, java og jstl.
 
 Webapplikationen bør bygges af almindelige Java klasser, servlets, og JSP-sider.
