@@ -1,10 +1,10 @@
 # Punkter fra review
-* **leveringsomkostninger** beregnes ud fra afstand (postnr) og vægt/størrelse (matrialer) - dette er et gæt da det ikke er specificeret i videoen.
+* **leveringsomkostninger** beregnes ud fra afstand (postnr) og vægt/størrelse (materialer) - dette er et gæt da det ikke er specificeret i videoen.
 * **Beklædningstyper** kan vælges i forskellige typer og farver (eller umalet)
 * **Personlig kontakt** mellem sælger og kunden på telefon eller mail, med henblik på et tilbud og vejledning m.m. efter forespørgsel er sendt  
-* **Mondteringsvejledning** sendes med predefineret carporte - er egen database nødvendig?
-* **Matrialedatabase** redigering?
-* **Matriale størrelse** skal specificeres af systemet baseret på carportens størrelse
+* **Monteringsvejledning** sendes med predefineret carporte - er egen database nødvendig?
+* **Materialedatabase** redigering?
+* **Materiale størrelse** skal specificeres af systemet baseret på carportens størrelse (eksempel på materiale med størrelse: Træbræt 100x150mm)
 * **Konstruktionsbeskrivelse** sendes til kunden, som bilag til salgstilbud (i stedet for en stk liste)
 
 ## Konstruktionsbeskrivelses eksempel (nuværende system)
@@ -15,5 +15,5 @@ Gulv: Husmandsgulv 21x110mm
 Tag:
 Spærtype: spær med rejsning
 Remtype: spærtræ 45x195
-Tagmatreriale: Benders brun
+Tagmateriale: Benders brun
 Salgspris: kr. 22328
