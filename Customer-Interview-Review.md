@@ -9,11 +9,19 @@
 
 ## Konstruktionsbeskrivelses eksempel (nuværende system)
 Carport 4,2 x 6,6 mtr.
-Redskabsrum 2,1 x 2m1 metr.
+
+Redskabsrum: 2,1 x 2m1 metr.
+
 Beklædning: K33 16x100mm
+
 Gulv: Husmandsgulv 21x110mm
+
 Tag:
+
 Spærtype: spær med rejsning
+
 Remtype: spærtræ 45x195
+
 Tagmateriale: Benders brun
+
 Salgspris: kr. 22328
