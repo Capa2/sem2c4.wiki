@@ -1,0 +1,19 @@
+# Punkter fra review
+* **leveringsomkostninger** beregnes ud fra afstand (postnr) og vægt/størrelse (matrialer)
+* **Beklædningstyper** kan vælges i forskellige typer og farver (eller umalet)
+* **Personlig kontakt** mellem sælger og kunden på telefon eller mail, med henblik på et tilbud og vejledning m.m. efter forespørgsel er sendt  
+* **Mondteringsvejledning** sendes med predefineret carporte - er egen database nødvendig?
+* **Matrialedatabase** redigering?
+* **Matriale størrelse** skal specificeres af systemet baseret på carportens størrelse
+* **Konstruktionsbeskrivelse** sendes til kunden, som bilag til salgstilbud (i stedet for en stk liste)
+
+## Konstruktionsbeskrivelses eksempel (nuværende system)
+Carport 4,2 x 6,6 mtr.
+Redskabsrum 2,1 x 2m1 metr.
+Beklædning: K33 16x100mm
+Gulv: Husmandsgulv 21x110mm
+Tag:
+Spærtype: spær med rejsning
+Remtype: spærtræ 45x195
+Tagmatreriale: Benders brun
+Salgspris: kr. 22328
