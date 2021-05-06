@@ -1,8 +1,13 @@
 # To do // Torsdag
-* domænemodel (johan)
-* ERR Diagram - opdater efter video review (johan)
-* aktivitetsdiagram (alex)
-* startkode (alex)
+## Johan:
+* check domænemodel
+* ERR Diagram - opdater efter video review
+* navigationsdiagram
+
+## Alex:
+* aktivitetsdiagram
+* startkode
+* Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) og skriv opsumering som oplæg til dokumentationsstrategi 
 
 Todo // Fredag
 START KODE
