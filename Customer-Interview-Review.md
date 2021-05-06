@@ -25,3 +25,6 @@ Remtype: spærtræ 45x195
 Tagmateriale: Benders brun
 
 Salgspris: kr. 22328
+
+# Screenshots
+![stkliste](https://i.imgur.com/p0ED5us.png)
