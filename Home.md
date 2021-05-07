@@ -10,8 +10,8 @@
 * Uddelegere ansvarsområder og/eller opgaver
 * Klargør test-indhold til database
 
-## Scheduling
-* We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed
+## Team meetings
+* We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
 
 ## Ressources
 * [Moodle: Semester project](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149)
