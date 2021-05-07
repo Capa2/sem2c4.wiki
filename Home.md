@@ -10,7 +10,7 @@
 * Uddelegere ansvarsområder og/eller opgaver
 * Klargør test-indhold til database
 
-# Scheduling
+## Scheduling
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed
 
 ## Ressources
