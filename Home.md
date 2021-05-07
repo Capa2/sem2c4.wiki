@@ -1,4 +1,4 @@
-# Todo
+## Todo
 * redo projects (wiki)
 * Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) og skriv opsumering som oplæg til dokumentationsstrategi 
 * startcodes
@@ -14,8 +14,8 @@
 * [Moodle: Semester project](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149)
 * [Fog Carporte](https://www.johannesfog.dk/carporte)
 * [Skræddersyede carporte](https://www.johannesfog.dk/byggecenter/service/quickbyg/)
-### Evt
+### Misc.
 * html: [onfocusout](https://www.w3schools.com/jsref/event_onfocusout.asp)
 * html: [onchange](https://www.w3schools.com/jsref/event_onchange.asp)
-## Status på implementering
+## Dev Status
 Ingen implementering endnu.
