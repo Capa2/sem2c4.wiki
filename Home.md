@@ -3,7 +3,7 @@
 * Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) og skriv opsumering som oplæg til dokumentationsstrategi 
 * startcodes
 
-# Misc. tasks:
+## Todo later:
 * Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) til process og rapport og bliv enige om en dokumentationsstrategi hurtigst muligt
 * Læs kort om [Facade pattern](https://en.wikipedia.org/wiki/Facade_pattern)
 * Skrive (mere på) wiki dokumenter: krav, customer, scheduling, philosophy
