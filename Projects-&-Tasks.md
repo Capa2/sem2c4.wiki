@@ -1,6 +1,3 @@
-# Scheduling
-* We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed
-
 # Progress tracking
 * Tasks must be defined as an issue in the projects section
 * Project progress should be kept up to date at all times
