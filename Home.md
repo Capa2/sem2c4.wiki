@@ -1,12 +1,5 @@
-## Todo
-
-
-## Todo later:
-* Gennemgå [krav](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149&chapterid=4704) til process og rapport og bliv enige om en dokumentationsstrategi hurtigst muligt
+## Todo:
 * Læs kort om [Facade pattern](https://en.wikipedia.org/wiki/Facade_pattern)
-* Skrive (mere på) wiki dokumenter: krav, customer, scheduling, philosophy
-* Uddelegere ansvarsområder og/eller opgaver
-* Klargør test-indhold til database
 
 ## Team meetings
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
