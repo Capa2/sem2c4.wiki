@@ -1,3 +1,9 @@
+#Mandag - vejledning
+* En opdateret domænemodel
+* Et friskt EER-diagram
+* IntelliJ åben med kildekoden, så vi kan kigge på det
+* Test cases, så vi kan se koden køre i praksis
+
 ## Todo:
 * Læs kort om [Facade pattern](https://en.wikipedia.org/wiki/Facade_pattern)
 
