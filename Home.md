@@ -1,4 +1,4 @@
-#Mandag - vejledning
+## Mandag - vejledning
 * En opdateret domænemodel
 * Et friskt EER-diagram
 * IntelliJ åben med kildekoden, så vi kan kigge på det
