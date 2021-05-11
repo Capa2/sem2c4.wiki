@@ -1,7 +1,8 @@
 # Fog Carport
 Service: vejledning, produkt tegning, byggevejledning, og byggematrialer.
 
-# noter fra bill of material video (jon)
+# noter fra bill of material video
+[Video link](https://cphbusiness.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=64e7f216-0bb4-4ead-b4fe-ad24010c9971)
 ### stolper 
 * 3m høj (90cm under jorden, 210 over jorden)
 maximum afstand = 310
