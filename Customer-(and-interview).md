@@ -1,6 +1,18 @@
+# Fog Carport
 Service: vejledning, produkt tegning, byggevejledning, og byggematrialer.
 
-# Punkter fra review
+# noter fra bill of material video (jon)
+###stolper 
+* 3m høj (90cm under jorden, 210 over jorden)
+maximum afstand = 310
+fast start afstand = 100
+###rem
+* remme er brædder som løber på hver side af carporten ca hvor det bærende spæretræ ender
+* Rem længde = carport længde
+* spæretræ er de blælker som bære taget
+* antal spæretræ = bære afstand(55cm) / carport bredde rundet op
+
+# noter fra kundebesøg video
 * **leveringsomkostninger** beregnes ud fra afstand (postnr) og vægt/størrelse (materialer) - dette er et gæt da det ikke er specificeret i videoen.
 * **Beklædningstyper** kan vælges i forskellige typer og farver (eller umalet)
 * **Personlig kontakt** mellem sælger og kunden på telefon eller mail, med henblik på et tilbud og vejledning m.m. efter forespørgsel er sendt  
