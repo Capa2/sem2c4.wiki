@@ -18,4 +18,4 @@
 
 > 4) test_database 
 
-Efter mødet med Kim blev vi enige om at blive færdige med det vi var/er igang med og starte på user stories følgende dag d. 12/05-2021.
+> Efter mødet med Kim blev vi enige om at blive færdige med det vi var/er igang med og starte på user stories følgende dag d. 12/05-2021.
