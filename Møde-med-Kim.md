@@ -10,12 +10,12 @@
 
 > User stoires 
 
-> 1. 
+> 1) 1. (markeret i user stories) 
 
-> 2. 
+> 2) 2. (markeret i user stories)
 
-> og 
+> 3) Generering af stykliste som user story 
 
-> Generering af stykliste som user story 
+> 4) test_database 
 
-> test_database 
+Efter mødet med Kim blev vi enige om at blive færdige med det vi var/er igang med og starte på user stories følgende dag d. 12/05-2021.
