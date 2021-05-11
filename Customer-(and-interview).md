@@ -2,13 +2,14 @@
 Service: vejledning, produkt tegning, byggevejledning, og byggematrialer.
 
 # noter fra bill of material video (jon)
-###stolper 
+### stolper 
 * 3m høj (90cm under jorden, 210 over jorden)
 maximum afstand = 310
 fast start afstand = 100
-###rem
+### rem
 * remme er brædder som løber på hver side af carporten ca hvor det bærende spæretræ ender
 * Rem længde = carport længde
+### spæretræ
 * spæretræ er de blælker som bære taget
 * antal spæretræ = bære afstand(55cm) / carport bredde rundet op
 
