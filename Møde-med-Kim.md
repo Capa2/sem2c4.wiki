@@ -8,14 +8,14 @@
 
 * Prioritering til næste møde med Kim. 
 
->User stoires 
+> User stoires 
 
->1. 
+> 1. 
 
->2. 
+> 2. 
 
->og 
+> og 
 
->Generering af stykliste som user story 
+> Generering af stykliste som user story 
 
->test_database 
+> test_database 
