@@ -10,9 +10,9 @@
 
 > User stoires 
 
-> 1) 1. (markeret i user stories) 
+> 1) (markeret i user stories) 
 
-> 2) 2. (markeret i user stories)
+> 2) (markeret i user stories)
 
 > 3) Generering af stykliste som user story 
 
