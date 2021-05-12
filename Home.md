@@ -10,13 +10,15 @@
 ## Team meetings
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
 
-## Dev Status
+## Dev status
 No implementation
 
 ## Ressources
 * [Moodle: Semester project](https://cphbusiness.mrooms.net/mod/book/view.php?id=326149)
 * [Fog Carporte](https://www.johannesfog.dk/carporte)
 * [Skræddersyede carporte](https://www.johannesfog.dk/byggecenter/service/quickbyg/)
+* [SVG Workshop - statiske tegningerLektion](https://cphbusiness.mrooms.net/mod/lesson/view.php?id=328087)
+* [SVG Workshop: dynamiske tegninger i JavaLektion](https://cphbusiness.mrooms.net/mod/lesson/view.php?id=328094)
 * [SVG repo](https://github.com/jonbertelsen/svg2021)
 ### Misc.
 * html: [onfocusout](https://www.w3schools.com/jsref/event_onfocusout.asp)
