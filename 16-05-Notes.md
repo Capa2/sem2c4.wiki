@@ -1,11 +1,11 @@
 ## todo today
 
 index.jsp
-get all models from application scope
-click model -> send picked model with request to model.jsp
+get all models from application scope DONE
+click model -> send picked model with request to model.jsp DONE
 
 model.jsp
-get carport from request
+get carport from request DONE
 click query -> save carport in session -> go to register
 
 register
@@ -13,13 +13,7 @@ register or login
 if carport object in session -> go to query.jsp
 else go to index.jsp
 
-## maybe todo
-indsæt carport og matrialer i databasen
-ændringer i database tabeller???
-indsæt carport modeller på index
-model.jsp -> register.jsp -> query.jsp
-send forspørgsel -> if carport i session state -> login/register -> query
-model.jsp dynamisk overskrift
+Get pictures of all models, named [modelname].jpg and load dynamically
 
 index filter
-matriale database script
+matriale database script DONE
