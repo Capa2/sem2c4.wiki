@@ -1,0 +1,1 @@
+Johan og jeg har snakket om hvad vi kunne have gjort bedre i forhold til projektarbejdet, vi er blevet enige om at kommunikationen kunne have været lidt bedre
