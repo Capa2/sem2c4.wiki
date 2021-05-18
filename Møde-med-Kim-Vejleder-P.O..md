@@ -22,7 +22,7 @@
 
 ## Møde med Kim/Vejleder/P.O. d. 18/05-2021
 
-*Start med noget kode der let fungerer og opfylder acceptencekriterierne.
+* Start med noget kode der let fungerer og opfylder acceptencekriterierne.
 
 > kodefunktionalitet og så byg ovenpå.
 
