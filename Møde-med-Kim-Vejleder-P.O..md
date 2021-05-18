@@ -1,4 +1,4 @@
-## Møde med Kim/Vejleder/P.O.
+## Møde med Kim/Vejleder/P.O. d. 11/05-2021
 
 * Vi skal være bedre til at fokusere på at, user stories, bliver færdige.
 > I stedet for at bygge back-end op.
@@ -19,3 +19,11 @@
 > 4) test_database 
 
 > Efter mødet med Kim blev vi enige om at blive færdige med det vi var/er igang med og starte på user stories følgende dag d. 12/05-2021.
+
+## Møde med Kim/Vejleder/P.O. d. 18/05-2021
+
+*Start med noget kode der let fungerer og opfylder acceptencekriterierne.
+
+> kodefunktionalitet og så byg ovenpå.
+
+> for at få opfyldt mindstekravene på userstories.
