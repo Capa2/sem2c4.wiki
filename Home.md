@@ -4,6 +4,7 @@
 * quick build page
 * push to droplet
 ### quick fixes
+* create sql script to drop & create entire db in it's current form
 * redirect signup to index
 * carport width/length database fix
 ### optional
