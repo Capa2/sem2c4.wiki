@@ -24,7 +24,7 @@
 * lav createResponse i facade og mapper så sælger kan skrive besked
 * change it so that sælger can se the single query
 * se om string bliver ganget med nr
-*lav createResapone i responseFacade og responseMapper
+* lav createResapone i responseFacade og responseMapper
 
 ## Team meetings
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
