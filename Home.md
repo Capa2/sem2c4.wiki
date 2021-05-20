@@ -21,6 +21,7 @@
 * billede hvis den har et modelnavn 
 * se om string bliver ganget med nr
 * sælger laver ikke  forespørgsel ved at gå til forespørgsel
+* lav createResponse i facade og mapper så sælger kan skrive besked
 
 ## Team meetings
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
