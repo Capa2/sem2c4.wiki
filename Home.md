@@ -14,6 +14,12 @@
 * create sql script to drop & create entire db in it's current form -- done
 * redirect signup to index -- done
 * carport width/length database fix -- done
+* make wantBuilder option on modelpage tick box
+* add wantBuilder to queryFacade querymapper
+* tilføj wantBuilder til querypage og command
+* lav en lidt lækkerside på querypage 
+* billede hvis den har et modelnavn 
+* se om string bliver ganget med nr
 
 ## Team meetings
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
