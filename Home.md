@@ -1,8 +1,11 @@
 # Todo thu 20/05
-* redirect signup to index
+### major tasks
 * employee response system on query page - focus on completing user story requirements: [s2, s3, s4]
 * quick build page
+### quick fixes
+* redirect signup to index
 * carport width/length database fix
+### optional
 * (optional) add to svg
 * (optional) add more materials to database
 * (optional) refactor project
