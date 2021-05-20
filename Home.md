@@ -1,18 +1,19 @@
 # Todo thu 20/05
 ### major tasks
 * employee response system on query page - focus on completing user story requirements: [s2, s3, s4]
-* quick build page -- done
 * push to droplet
-### quick fixes
-* create sql script to drop & create entire db in it's current form
-* redirect signup to index -- done
-* carport width/length database fix
+* fix to svg -- in progress
+
 ### optional
-* (optional) add to svg
 * (optional) add more materials to database
 * (optional) refactor project
 * (optional) add tests
 
+### done:
+* quick build page -- done
+* create sql script to drop & create entire db in it's current form -- done
+* redirect signup to index -- done
+* carport width/length database fix -- done
 
 ## Team meetings
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
