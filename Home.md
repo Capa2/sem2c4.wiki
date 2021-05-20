@@ -20,6 +20,7 @@
 * lav en lidt lækkerside på querypage 
 * billede hvis den har et modelnavn 
 * se om string bliver ganget med nr
+* sælger laver ikke  forespørgsel ved at gå til forespørgsel
 
 ## Team meetings
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
