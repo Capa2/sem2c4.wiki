@@ -1,11 +1,11 @@
 # Todo thu 20/05
 ### major tasks
 * employee response system on query page - focus on completing user story requirements: [s2, s3, s4]
-* quick build page -- needs processing on query.jsp
+* quick build page -- done
 * push to droplet
 ### quick fixes
 * create sql script to drop & create entire db in it's current form
-* redirect signup to index
+* redirect signup to index -- done
 * carport width/length database fix
 ### optional
 * (optional) add to svg
