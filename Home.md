@@ -2,6 +2,7 @@
 ### major tasks
 * employee response system on query page - focus on completing user story requirements: [s2, s3, s4]
 * quick build page
+* push to droplet
 ### quick fixes
 * redirect signup to index
 * carport width/length database fix
