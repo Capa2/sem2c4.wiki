@@ -26,6 +26,7 @@
 * se om string bliver ganget med nr.
 * lav createResapone i responseFacade og responseMapper.
 * så vises "Du har sendt en forespørgsel" på ikke på sælgers side.
+* gør så employees ikke kan trykke på sendforespørgsel v (lavet til at employee ikke sender forspørgsel).
 
 ## Team meetings
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
