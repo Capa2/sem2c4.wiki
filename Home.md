@@ -2,7 +2,9 @@
 * redirect signup to index
 * employee response system on query page - focus on completing user story requirements: [s2, s3, s4]
 * quick build page
+* carport width/length database fix
 * (optional) add to svg
+* (optional) add more materials to database
 * (optional) refactor project
 * (optional) add tests
 
