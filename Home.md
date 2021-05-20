@@ -11,21 +11,21 @@
 
 ### done:
 * quick build page -- done
-* create sql script to drop & create entire db in it's current form -- done
-* redirect signup to index -- done
-* carport width/length database fix -- done
-* make wantBuilder option on modelpage tick box
-* add wantBuilder to queryFacade querymapper
-* tilføj wantBuilder til querypage og command
+* create sql script to drop & create entire db in it's current form -- done.
+* redirect signup to index -- done.
+* carport width/length database fix -- done.
+* make wantBuilder option on modelpage tick box.
+* add wantBuilder to queryFacade querymapper.
+* tilføj wantBuilder til querypage og command.
 * lav en lidt lækkerside på querypage 
-* billede hvis den har et modelnavn 
-* se om string bliver ganget med nr
-* sælger laver ikke  forespørgsel ved at gå til forespørgsel
-* lav createResponse i facade og mapper så sælger kan skrive besked
-* change it so that sælger can se the single query
-* se om string bliver ganget med nr
-* lav createResapone i responseFacade og responseMapper
-* så vises "Du har sendt en forespørgsel på ikke på sælgers side"
+* billede hvis den har et modelnavn .
+* se om string bliver ganget med nr.
+* sælger laver ikke  forespørgsel ved at gå til forespørgsel.
+* lav createResponse i facade og mapper så sælger kan skrive besked.
+* change it so that sælger can se the single query.
+* se om string bliver ganget med nr.
+* lav createResapone i responseFacade og responseMapper.
+* så vises "Du har sendt en forespørgsel" på ikke på sælgers side.
 
 ## Team meetings
 * We meet at 9:00 every day unless otherwise agreed upon, and schedule meetings throughout the day as needed.
