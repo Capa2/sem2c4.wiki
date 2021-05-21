@@ -1,8 +1,11 @@
-# Todo thu 20/05
+# Todo fri 21/05
 ### major tasks
-* employee response system on query page - focus on completing user story requirements: [s2, s3, s4]
-* push to droplet
-* fix to svg -- in progress
+* droplet
+* database online 
+* svg
+* tickbox customer
+* response employee or contactinformation email/phone
+* test i aften måske
 
 ### optional
 * (optional) add more materials to database
