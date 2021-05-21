@@ -1,7 +1,6 @@
 # Todo fri 21/05
 ### Major tasks
 * query page: customer details (name, email, phone).
-* test i aften måske
 
 ### Optional tasks
 * query page: employee response (incl. name, email, phone of employee).
