@@ -1,20 +1,20 @@
 # Todo fri 21/05
 ### Major tasks
-* Query customer need help tickbox
 * query page: customer details (name, email, phone).
-* add more materials and variations of Bom
 * test i aften måske
 
 ### Optional tasks
 * query page: employee response (incl. name, email, phone of employee).
 * query page: offer price.
-* add more materials to database, and create carport variations in bomBuilder
 * refactor project
 * build tests
+* Query customer need help tickbox
 
 ### Done
+* add more materials and variations of Bom
 * Working droplet version (site/db) 
 * Working SVG drawings
+* add more materials to database, and create carport variations in bomBuilder
 
 
 
