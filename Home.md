@@ -2,6 +2,7 @@
 ### Major tasks
 * Query customer need help tickbox
 * query page: customer details (name, email, phone).
+* add more materials and variations of Bom
 * test i aften måske
 
 ### Optional tasks
