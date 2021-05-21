@@ -1,12 +1,12 @@
 # Todo fri 21/05
-### major tasks
+### Major tasks
 * Working droplet version (site/db) 
 * Working SVG drawings
 * Query customer need help tickbox
 * query page: customer details (name, email, phone).
 * test i aften måske
 
-### optional
+### Optional tasks
 * query page: employee response (incl. name, email, phone of employee).
 * query page: offer price.
 * add more materials to database, and create carport variations in bomBuilder
