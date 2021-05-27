@@ -2,13 +2,12 @@
 ### Begge:
 * Mere dokumentation af opgave og aftaler, referater af møder etc.
 * Dele opgaven over i mindre bidder
-* Må gerne være hurtigere
-* Behøver ikke være så kompliceret
 
 ### Johan:
 * Start med en basal løsning og byg på, i stedet for at starte med en avanceret løsning som skal skæres fra i sidste øjeblik
 * Vær mere åben over for andres idéer og arbejdsmetoder
 * Bliv bedre til at spørge om hjælp
+* Sigt mere præcist efter målet
 
 ### Alex:
 * Del dine idéer/tanker oftere og tidligere: deltag mere i idé og planlægningsfacen, 
