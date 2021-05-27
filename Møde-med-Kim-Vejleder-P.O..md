@@ -1,4 +1,4 @@
-## Team retrospektiv 27:05
+## Team retrospektiv 27/05
 ### Begge:
 * Mere dokumentation af opgave og aftaler, referater af møder etc.
 * Dele opgaven over i mindre bidder
