@@ -6,9 +6,9 @@
 * Behøver ikke være så kompliceret
 
 ### Johan:
-Start med en basal løsning og byg på, i stedet for at starte med en avanceret løsning som skal skæres fra i sidste øjeblik
-Vær mere åben over for andres idéer og arbejdsmetoder
-bliv bedre til at spørge om hjælp
+* Start med en basal løsning og byg på, i stedet for at starte med en avanceret løsning som skal skæres fra i sidste øjeblik
+* Vær mere åben over for andres idéer og arbejdsmetoder
+* Bliv bedre til at spørge om hjælp
 
 ### Alex:
 * Del dine idéer/tanker oftere og tidligere: deltag mere i idé og planlægningsfacen, 
