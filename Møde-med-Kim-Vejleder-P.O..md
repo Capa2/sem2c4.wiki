@@ -1,3 +1,10 @@
+## Møde med Kim/Vejleder/P.O. d. 27/05-2021
+* Skrive om hvorfor user stories ikke er kommet med i det sidste sprint.
+* Husk at kommenter at SVG ikke stiller skuret i hjørnet altid.
+* vi kan se indkøbspris og anbefalet salgspris men vi kan ikke ændre det.
+* husk at dokumenter og refekter alt og hæve os op på et metaplan over overskue stuationen.
+* må gerne være kritisk overfor projektformen.
+
 ## Team retrospektiv 27/05
 ### Begge:
 * Mere dokumentation af opgave og aftaler, referater af møder etc.
